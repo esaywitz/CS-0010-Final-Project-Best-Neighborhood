@@ -1,5 +1,4 @@
 # CS-0010-Final-Project-Best-Neighborhood
- CS-0010-Final-Project-Best-Neighborhood
 
 # Team Name: Hood Hunters
 
