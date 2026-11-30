@@ -27,5 +27,6 @@ https://data.wprdc.org/dataset/pittsburgh-american-community-survey-2015-miscell
 
 This data set contains estimated total populations for every neighborhood in Pittsburgh, along with a margin of error.
 
-### Allegheny County Property Sale Transactions
+### Sale Price and House Quality
+https://data.wprdc.org/dataset/real-estate-sales
 This dataset contains data on all Real Property parcels that have sold since 2013 in Allegheny County, PA. My repository takes the property value and quality of neighborhoods in Pittsburgh. I then compared the housing price to house quality to get an idea of the "best" neighborhood by this metric.
