@@ -6,7 +6,7 @@
 This repo is used to determine the best neighborhood by comparing the crime rate, housing prices, and the number of bus stops per neighborhood.
 
 ## Team Members
-- Ezra Saywitz - ess192@pitt.edu
+- Ezra Saywitz - ess192@pitt.edu - github also has ess192-prog, my other account, couldn't figure out how to get VS code to change between them so I added it to the repo
 - Austin Sheets - ahs190@pitt.edu
 - Christopher Lattari - cfl29@pitt.edu
 
